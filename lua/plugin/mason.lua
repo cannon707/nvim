@@ -9,6 +9,7 @@ local lsp_servers = {
 	"lua_ls",
 	"yamlls", -- yaml-language-server yamlls (keywords: yaml)
 	"marksman",
+    "ts_ls",
 }
 
 local mason_package_names = {
@@ -17,6 +18,10 @@ local mason_package_names = {
 	"stylua", --depends on unzip --formatter
 	"google-java-format", --formatter
     "markdownlint-cli2", --linter
+    "typescript-language-server", --used by ember.nvim
+    "ember-language-server",
+    "eslint-lsp",
+    --"glint", -- this is going to take some more thinking? I need to download here probably??
 }
 
 local servers = vim.list_extend(vim.list_extend({}, lsp_servers), mason_package_names)
